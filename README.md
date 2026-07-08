@@ -1,16 +1,61 @@
-## Hi there 👋
+## Hi, I'm Christopher Emmanuel👋
+## 👨‍💻About me
+I am a cybersecurity student at NIIT Port Harcourt with a strong interest in both offensive and defensive security.
+I'm passionate about building hands-on cybersecurity projects to strenghten my technical skills and deepen my inderstanding of real-world security challanges.
 
-<!--
-**chris-cybertech/chris-cybertech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️Skills
+- Operating Systems
+- Communication and Documentation
+- Penetration Testing
+- Log Analysis
+- Malware Analysis
+- Digital Forensics
+- OSINT Investigation
+- Threat Hunting
+- Vulnerability Accessment 
+- Analytic Thinking and Problem Solving
 
-Here are some ideas to get you started:
+## 📂Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project                      Description                                                                Repository
+Osint Investigation             conduct an osint investigation on a target system                          coming soon
+Log Analysis                    analyze IIS and windows event logs to identify potential threats           coming soon
+
+## Networking
+- TCP/IP
+- DNS
+- HTTP
+- FTP
+- SSH
+- TELNET 
+
+## 💻Technologies
+- Windows
+- Linux
+- Kali Linux
+- Windows Server
+- VMware
+- Hyper-V
+- Microsoft Defender
+- Nmap
+- Wireshark
+- Burp Suite
+- Metasploit Framework
+- Git
+- GitHub
+- OWASP ZAP
+
+## 🎯Goal
+To become a professional cybersecurity analyst by building projects, continuously improving my technical skills and contributing to the cybersecurity community.
+
+## 📄Certification
+- ISC2 Certified in cybersecurity (CC)
+- CompTIA Security+ (in progress)
+
+## 🏫Education
+- Rivers State University
+- NIIT Port Harcourt Cyber Security Profile
+
+## 📲Contact
+- Email: echristopher272@gmail.com
+- Whatsapp : +2348156983574
