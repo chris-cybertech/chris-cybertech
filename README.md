@@ -1,6 +1,6 @@
 ## Hi, I'm Christopher Emmanuel👋
 ## 👨‍💻About me
-I am a cybersecurity student at NIIT Port Harcourt with a strong interest in both offensive and defensive security.
+I am a cybersecurity analyst with a strong interest in both offensive and defensive security.
 I'm passionate about building hands-on cybersecurity projects to strenghten my technical skills and deepen my understanding of real-world security challanges.
 
 ## 🛠️Skills
